@@ -1,0 +1,66 @@
+body {
+  margin: 0;
+  background: rgb(212, 221, 245);
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
+    'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue',
+    sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+code {
+  font-family: source-code-pro, Menlo, Monaco, Consolas, 'Courier New',
+    monospace;
+}
+.pro_list{
+  width: 100%;
+}
+table,th,td{
+  /* border: 1px solid black; */
+}
+th,td{
+  padding: 7px;
+  font-size: 20px;
+}
+table{
+  margin: auto;
+  width: 80%;
+  text-align: center;
+  margin-top: 50px;
+}
+.add_pro{
+  text-align: right;
+  width: 80%;
+  margin-top: 50px;
+}
+button{
+  width: 120px;
+  height: 40px;
+  font-size: 17px;
+  font-weight: 700;
+}
+.form{
+  width: 25%;
+  height: 400px;
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%,-50%);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  background: white;
+  text-align: center;
+  border-radius: 10px;
+  box-shadow: 3px 5px 5px rgba(0, 0, 0, 0.3);
+}
+.form button{
+  margin: 15px auto;
+}
+input{
+  border: none;
+  border-bottom: 1px solid black;
+  margin: 10px 20px;
+  font-size: 17px;
+  outline: none;
+}
